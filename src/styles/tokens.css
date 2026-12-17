@@ -1,0 +1,112 @@
+/* Design tokens strictly derived from _reference/tokens.json */
+
+:root {
+  /* === Background & Surface Colors === */
+  --color-bg-maroon: rgb(118, 5, 51);
+  --color-bg-maroon-deep: rgb(74, 0, 30);
+  --color-bg-maroon-stat: rgb(105, 16, 54);
+  --color-bg-cream: rgb(255, 250, 235);
+  --color-bg-cream-alt: rgb(254, 250, 239);
+  --color-bg-cream-warm: rgb(250, 242, 220);
+  --color-bg-white: rgb(255, 255, 255);
+  --color-bg-ink: rgb(29, 23, 7);
+  --color-bg-plum-dark: rgb(29, 0, 44);
+
+  /* === Accent & Component Surface Colors === */
+  --color-accent-orange: rgb(255, 133, 47);
+  --color-accent-yellow: rgb(255, 246, 74);
+  --color-accent-yellow-bright: rgb(252, 255, 106);
+  --color-accent-pink: rgb(255, 165, 200);
+  --color-accent-pink-soft: rgb(245, 183, 210);
+  --color-accent-peach: rgb(254, 162, 104);
+  --color-accent-peach-light: rgb(246, 183, 160);
+  --color-accent-coral: rgb(253, 122, 92);
+  --color-accent-lavender: rgb(198, 159, 244);
+  --color-accent-purple: rgb(185, 115, 255);
+  --color-accent-purple-deep: rgb(78, 1, 157);
+  --color-accent-lime: rgb(200, 243, 65);
+  --color-accent-lime-soft: rgb(215, 255, 133);
+
+  /* === Text Colors === */
+  --color-text-ink: rgb(29, 23, 7);
+  --color-text-muted: rgb(117, 117, 117);
+  --color-text-white: rgb(255, 255, 255);
+  --color-text-silver: rgb(232, 232, 232);
+  --color-text-maroon: rgb(118, 5, 51);
+  --color-text-peach: rgb(255, 180, 151);
+  --color-text-lilac: rgb(237, 178, 255);
+  --color-text-blush: rgb(255, 186, 219);
+  --color-text-forest: rgb(30, 92, 70);
+
+  /* === Borders & Shadows === */
+  --color-border-subtle: rgb(118, 118, 118);
+  --border-subtle: 1px solid rgb(118, 118, 118);
+  --shadow-none: none;
+
+  /* === Font Families === */
+  --font-display-regular: 'Recoleta Regular', Georgia, serif;
+  --font-display-medium: 'Recoleta Medium', Georgia, serif;
+  --font-display-semibold: 'Recoleta SemiBold', Georgia, serif;
+  --font-display-alt: 'Recoleta Alt SemiBold', Georgia, serif;
+  --font-sans: 'Mona Sans', sans-serif;
+  --font-sans-variable: 'Mona Sans Variable', 'Mona Sans', sans-serif;
+  --font-geist: 'Geist', sans-serif;
+
+  /* === Container Max-Widths === */
+  --max-w-container: 1280px;
+  --max-w-content-lg: 1200px;
+  --max-w-881: 881px;
+  --max-w-cta: 822px;
+  --max-w-732: 732px;
+  --max-w-700: 700px;
+  --max-w-642: 642px;
+  --max-w-625: 625px;
+  --max-w-600: 600px;
+  --max-w-580: 580px;
+  --max-w-525: 525px;
+  --max-w-420: 420px;
+  --max-w-339: 339px;
+  --max-w-327: 327px;
+  --max-w-325: 325px;
+  --max-w-300: 300px;
+  --max-w-260: 260px;
+  --max-w-220: 220px;
+
+  /* === Spacing & Gaps === */
+  --gap-4: 4px;
+  --gap-6: 6px;
+  --gap-8: 8px;
+  --gap-10: 10px;
+  --gap-12: 12px;
+  --gap-16: 16px;
+  --gap-20: 20px;
+  --gap-24: 24px;
+  --gap-32: 32px;
+  --gap-33: 33px;
+  --gap-48: 48px;
+  --gap-57: 57px;
+  --gap-64: 64px;
+  --gap-72: 72px;
+  --gap-100: 100px;
+  --gap-106: 106px;
+
+  --space-section-x: 32px;
+  --space-section-x-wide: 64px;
+  --space-section-y-96: 96px;
+  --space-section-y-120: 120px;
+  --space-section-y-160: 160px;
+  --space-hero-top: 160px;
+  --space-hero-bottom: 72px;
+  --space-story-top: 300px;
+  --space-footer-top: 71px;
+
+  /* === Border Radii === */
+  --radius-pill: 100px;
+  --radius-eyebrow: 6px 6px 6px 0px;
+  --radius-stat-pill: 82px 0px 0px 82px;
+  --radius-arch-top: 64px 64px 0px 0px;
+  --radius-24: 24px;
+  --radius-10: 10px;
+  --radius-46: 46px;
+  --radius-257: 257px;
+}

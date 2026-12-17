@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+_reference/
+_actual/
+scripts/
+.env
+.env.*
+.DS_Store
+*.log
